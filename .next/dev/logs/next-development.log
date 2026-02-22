@@ -1,0 +1,87 @@
+[00:00:02.294] Server  LOG     ✓ Ready in 1515ms
+[00:00:04.757] Server  ERROR   ⨯ ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[00:00:05.546] Browser ERROR   uncaughtError: Error: ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[00:00:05.792] Browser ERROR   ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:00:05.792] Browser ERROR   ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:03:16.532] Browser ERROR   ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:05:34.484] Browser ERROR   ./OneDrive/Documents/Software Projects/CMP463_Project2/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from 'react';
+    |          ^^^^^^^^
+  2 |  
+  3 | function Header({ title }) {
+  4 |   return <h1>{title ? title : 'Default title'}</h1>;
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:06:16.051] Server  LOG     ✓ Compiled in 209ms
+[00:06:16.440] Server  ERROR   ⨯ ReferenceError: useState is not defined
+[00:06:16.782] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:16.782] Browser ERROR   uncaughtError: ReferenceError: useState is not defined
+[00:06:58.651] Server  ERROR   ⨯ ReferenceError: useState is not defined
+[00:06:58.899] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:58.899] Browser ERROR   uncaughtError: ReferenceError: useState is not defined
+[00:07:06.128] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:11.582] Browser ERROR   uncaughtError: ReferenceError: setLike is not defined
+[00:07:11.755] Browser ERROR   uncaughtError: ReferenceError: setLike is not defined
+[00:07:12.359] Browser ERROR   uncaughtError: ReferenceError: setLike is not defined
+[00:07:22.637] Server  LOG     ✓ Compiled in 14ms
